@@ -1,0 +1,45 @@
+<svg width="700" height="450" xmlns="http://www.w3.org/2000/svg">
+    <rect width="100%" height="100%" fill="white"/>
+
+    <text x="350.0" y="25" text-anchor="middle" font-size="20">
+        Зависимость времени линейного поиска от размера списка
+    </text>
+
+    <line x1="70" y1="380" x2="660" y2="380" stroke="black"/>
+    <line x1="70" y1="50" x2="70" y2="380" stroke="black"/>
+
+    <text x="350.0" y="430" text-anchor="middle" font-size="16">
+        Размер списка
+    </text>
+
+    <text x="20" y="225.0" text-anchor="middle" font-size="16" transform="rotate(-90 20,225.0)">
+        Время выполнения, сек
+    </text>
+
+    <polyline points="75.90,374.51 129.00,354.53 660.00,50.00" fill="none" stroke="blue" stroke-width="3"/>
+    
+    <circle cx="75.90" cy="374.51" r="5" fill="red"/>
+    <text x="75.90" y="362.51" text-anchor="middle" font-size="13">
+        0.002323
+    </text>
+    <text x="75.90" y="402" text-anchor="middle" font-size="13">
+        10
+    </text>
+        
+    <circle cx="129.00" cy="354.53" r="5" fill="red"/>
+    <text x="129.00" y="342.53" text-anchor="middle" font-size="13">
+        0.010776
+    </text>
+    <text x="129.00" y="402" text-anchor="middle" font-size="13">
+        100
+    </text>
+        
+    <circle cx="660.00" cy="50.00" r="5" fill="red"/>
+    <text x="660.00" y="38.00" text-anchor="middle" font-size="13">
+        0.139605
+    </text>
+    <text x="660.00" y="402" text-anchor="middle" font-size="13">
+        1000
+    </text>
+        
+</svg>
